@@ -1,2 +1,6 @@
-# Subnetwebsolver
-A responsive subnet calculator that calculates network ID, broadcast IP, subnet mask, usable hosts, first/last host, and next subnet.
+# Index.html
+
+A Pen created on CodePen.
+
+Original URL: [https://codepen.io/Idoko-Kingsley/pen/OPbbqRB](https://codepen.io/Idoko-Kingsley/pen/OPbbqRB).
+
